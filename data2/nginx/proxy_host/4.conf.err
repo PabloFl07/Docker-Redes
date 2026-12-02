@@ -1,0 +1,74 @@
+# ------------------------------------------------------------
+# localhost
+# ------------------------------------------------------------
+
+
+
+map $scheme $hsts_header_plain {
+    https   "max-age=63072000; preload";
+}
+map $scheme $hsts_header_subdomains {
+    https   "max-age=63072000;includeSubDomains; preload";
+}
+
+server {
+  set $forward_scheme http;
+  set $server         "172.20.0.3";
+  set $port           3000;
+
+  listen 80;
+listen [::]:80;
+
+
+  server_name localhost;
+http2 off;
+
+
+
+
+
+
+
+
+
+
+
+
+  access_log /data/logs/proxy-host-4_access.log proxy;
+  error_log /data/logs/proxy-host-4_error.log warn;
+
+
+location /local/ {
+    proxy_pass http://172.20.0.3:3000/;
+        }
+location /remote/ {
+    proxy_pass http://pruebaredes.alwaysdata.net/;
+    proxy_set_header Host pruebaredes.alwaysdata.net;
+}
+location /balanced/ {
+    proxy_pass http://balanceador/;
+        }
+
+
+
+
+
+
+  location / {
+
+
+
+
+
+
+    
+
+    # Proxy!
+    include conf.d/include/proxy.conf;
+  }
+
+
+  # Custom
+  include /data/nginx/custom/server_proxy[.]conf;
+}
+

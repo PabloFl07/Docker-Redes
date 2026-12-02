@@ -1,0 +1,262 @@
+2026-12-02T11:27:00.117Z INFO    [Global] Using Sqlite: /data/database.sqlite
+2026-12-02T11:27:00.128Z INFO    [Global] Creating a new JWT key pair...
+2026-12-02T11:27:00.203Z INFO    [Global] Wrote JWT key pair to config file: /data/keys.json
+2026-12-02T11:27:00.324Z INFO    [Migrate] Current database version: none
+2026-12-02T11:27:00.359Z INFO    [Migrate] [initial-schema] Migrating Up...
+2026-12-02T11:27:00.360Z INFO    [Migrate] [initial-schema] auth Table created
+2026-12-02T11:27:00.361Z INFO    [Migrate] [initial-schema] user Table created
+2026-12-02T11:27:00.362Z INFO    [Migrate] [initial-schema] user_permission Table created
+2026-12-02T11:27:00.362Z INFO    [Migrate] [initial-schema] proxy_host Table created
+2026-12-02T11:27:00.363Z INFO    [Migrate] [initial-schema] redirection_host Table created
+2026-12-02T11:27:00.364Z INFO    [Migrate] [initial-schema] dead_host Table created
+2026-12-02T11:27:00.364Z INFO    [Migrate] [initial-schema] stream Table created
+2026-12-02T11:27:00.364Z INFO    [Migrate] [initial-schema] access_list Table created
+2026-12-02T11:27:00.365Z INFO    [Migrate] [initial-schema] certificate Table created
+2026-12-02T11:27:00.365Z INFO    [Migrate] [initial-schema] access_list_auth Table created
+2026-12-02T11:27:00.366Z INFO    [Migrate] [initial-schema] audit_log Table created
+2026-12-02T11:27:00.366Z INFO    [Migrate] [websockets] Migrating Up...
+2026-12-02T11:27:00.366Z INFO    [Migrate] [websockets] proxy_host Table altered
+2026-12-02T11:27:00.367Z INFO    [Migrate] [forward_host] Migrating Up...
+2026-12-02T11:27:00.368Z INFO    [Migrate] [forward_host] proxy_host Table altered
+2026-12-02T11:27:00.368Z INFO    [Migrate] [http2_support] Migrating Up...
+2026-12-02T11:27:00.368Z INFO    [Migrate] [http2_support] proxy_host Table altered
+2026-12-02T11:27:00.369Z INFO    [Migrate] [http2_support] redirection_host Table altered
+2026-12-02T11:27:00.369Z INFO    [Migrate] [http2_support] dead_host Table altered
+2026-12-02T11:27:00.369Z INFO    [Migrate] [forward_scheme] Migrating Up...
+2026-12-02T11:27:00.369Z INFO    [Migrate] [forward_scheme] proxy_host Table altered
+2026-12-02T11:27:00.370Z INFO    [Migrate] [disabled] Migrating Up...
+2026-12-02T11:27:00.370Z INFO    [Migrate] [disabled] proxy_host Table altered
+2026-12-02T11:27:00.370Z INFO    [Migrate] [disabled] redirection_host Table altered
+2026-12-02T11:27:00.371Z INFO    [Migrate] [disabled] dead_host Table altered
+2026-12-02T11:27:00.371Z INFO    [Migrate] [disabled] stream Table altered
+2026-12-02T11:27:00.371Z INFO    [Migrate] [custom_locations] Migrating Up...
+2026-12-02T11:27:00.372Z INFO    [Migrate] [custom_locations] proxy_host Table altered
+2026-12-02T11:27:00.372Z INFO    [Migrate] [hsts] Migrating Up...
+2026-12-02T11:27:00.373Z INFO    [Migrate] [hsts] proxy_host Table altered
+2026-12-02T11:27:00.373Z INFO    [Migrate] [hsts] redirection_host Table altered
+2026-12-02T11:27:00.374Z INFO    [Migrate] [hsts] dead_host Table altered
+2026-12-02T11:27:00.374Z INFO    [Migrate] [settings] Migrating Up...
+2026-12-02T11:27:00.374Z INFO    [Migrate] [settings] setting Table created
+2026-12-02T11:27:00.375Z INFO    [Migrate] [access_list_client] Migrating Up...
+2026-12-02T11:27:00.375Z INFO    [Migrate] [access_list_client] access_list_client Table created
+2026-12-02T11:27:00.376Z INFO    [Migrate] [access_list_client] access_list Table altered
+2026-12-02T11:27:00.376Z INFO    [Migrate] [access_list_client_fix] Migrating Up...
+2026-12-02T11:27:00.377Z INFO    [Migrate] [access_list_client_fix] access_list Table altered
+2026-12-02T11:27:00.377Z INFO    [Migrate] [pass_auth] Migrating Up...
+2026-12-02T11:27:00.377Z INFO    [Migrate] [pass_auth] access_list Table altered
+2026-12-02T11:27:00.377Z INFO    [Migrate] [redirection_scheme] Migrating Up...
+2026-12-02T11:27:00.378Z INFO    [Migrate] [redirection_scheme] redirection_host Table altered
+2026-12-02T11:27:00.378Z INFO    [Migrate] [redirection_status_code] Migrating Up...
+2026-12-02T11:27:00.379Z INFO    [Migrate] [redirection_status_code] redirection_host Table altered
+2026-12-02T11:27:00.379Z INFO    [Migrate] [stream_domain] Migrating Up...
+2026-12-02T11:27:00.380Z INFO    [Migrate] [stream_domain] stream Table altered
+2026-12-02T11:27:00.380Z INFO    [Migrate] [stream_domain] Migrating Up...
+2026-12-02T11:27:00.380Z INFO    [Migrate] [stream_ssl] Migrating Up...
+2026-12-02T11:27:00.381Z INFO    [Migrate] [stream_ssl] stream Table altered
+2026-12-02T11:27:00.381Z INFO    [Migrate] [redirect_auto_scheme] Migrating Up...
+2026-12-02T11:27:00.391Z INFO    [Migrate] [redirect_auto_scheme] redirection_host Table altered
+2026-12-02T11:27:00.391Z INFO    [Migrate] [trust_forwarded_proto] Migrating Up...
+2026-12-02T11:27:00.392Z INFO    [Migrate] [trust_forwarded_proto] proxy_host Table altered
+2026-12-02T11:27:00.392Z INFO    [Migrate] [user_permission_meta] Migrating Up...
+2026-12-02T11:27:00.392Z INFO    [Migrate] [user_permission_meta] user_permission Table altered
+2026-12-02T11:27:00.418Z INFO    [Setup] Default settings added
+2026-12-02T11:27:00.418Z INFO    [Setup] Logrotate Timer initialized
+2026-12-02T11:27:00.425Z INFO    [Setup] Logrotate completed.
+2026-12-02T11:27:00.478Z INFO    [Global] IP Ranges fetch is enabled
+2026-12-02T11:27:00.478Z INFO    [IP Ranges] Fetching IP Ranges from online services...
+2026-12-02T11:27:00.478Z INFO    [IP Ranges] Fetching https://ip-ranges.amazonaws.com/ip-ranges.json
+2026-12-02T11:27:00.783Z INFO    [IP Ranges] Fetching https://www.cloudflare.com/ips-v4
+2026-12-02T11:27:00.844Z INFO    [IP Ranges] Fetching https://www.cloudflare.com/ips-v6
+2026-12-02T11:27:00.905Z INFO    [SSL] Let's Encrypt Renewal Timer initialized
+2026-12-02T11:27:00.905Z INFO    [SSL] Renewing SSL certs expiring within 30 days ...
+2026-12-02T11:27:00.907Z INFO    [IP Ranges] IP Ranges Renewal Timer initialized
+2026-12-02T11:27:00.908Z INFO    [SSL] Completed SSL cert renew process
+2026-12-02T11:27:00.909Z INFO    [Global] Backend PID 240 listening on port 3000 ...
+2026-12-02T11:27:25.894Z INFO    [Express] Creating a new user in setup mode
+2026-12-02T11:27:26.745Z INFO    [Remote Version] Fetching https://api.github.com/repos/NginxProxyManager/nginx-proxy-manager/releases/latest
+2026-12-02T11:30:39.262Z INFO    [Nginx] Reloading Nginx
+2026-12-02T11:31:24.393Z INFO    [Nginx] Reloading Nginx
+2026-12-02T11:32:02.581Z INFO    [Nginx] Reloading Nginx
+2026-12-02T11:32:48.746Z INFO    [Nginx] Reloading Nginx
+2026-12-02T11:33:25.160Z INFO    [Nginx] Reloading Nginx
+2026-12-02T11:34:47.003Z INFO    [Nginx] Reloading Nginx
+2026-12-02T11:35:29.267Z INFO    [Nginx] Reloading Nginx
+2026-12-02T11:41:02.548Z INFO    [Nginx] Reloading Nginx
+2026-12-02T11:41:16.275Z INFO    [Nginx] Reloading Nginx
+2026-12-02T11:42:00.968Z INFO    [Nginx] Reloading Nginx
+2026-12-02T12:18:19.122Z INFO    [Global] PID 240 received SIGTERM
+2026-12-02T14:45:19.756Z INFO    [Global] Using Sqlite: /data/database.sqlite
+2026-12-02T14:45:19.935Z INFO    [Migrate] Current database version: none
+2026-12-02T14:45:19.965Z INFO    [Setup] Logrotate Timer initialized
+2026-12-02T14:45:19.975Z INFO    [Setup] Logrotate completed.
+2026-12-02T14:45:20.053Z INFO    [Global] IP Ranges fetch is enabled
+2026-12-02T14:45:20.053Z INFO    [IP Ranges] Fetching IP Ranges from online services...
+2026-12-02T14:45:20.054Z INFO    [IP Ranges] Fetching https://ip-ranges.amazonaws.com/ip-ranges.json
+2026-12-02T14:45:20.454Z INFO    [IP Ranges] Fetching https://www.cloudflare.com/ips-v4
+2026-12-02T14:45:20.600Z INFO    [IP Ranges] Fetching https://www.cloudflare.com/ips-v6
+2026-12-02T14:45:20.755Z INFO    [SSL] Let's Encrypt Renewal Timer initialized
+2026-12-02T14:45:20.755Z INFO    [SSL] Renewing SSL certs expiring within 30 days ...
+2026-12-02T14:45:20.757Z INFO    [IP Ranges] IP Ranges Renewal Timer initialized
+2026-12-02T14:45:20.760Z INFO    [SSL] Completed SSL cert renew process
+2026-12-02T14:45:20.760Z INFO    [Global] Backend PID 238 listening on port 3000 ...
+2026-12-02T15:09:31.522Z INFO    [Global] PID 238 received SIGTERM
+2026-12-02T15:28:12.903Z INFO    [Global] Using Sqlite: /data/database.sqlite
+2026-12-02T15:28:13.074Z INFO    [Migrate] Current database version: none
+2026-12-02T15:28:13.103Z INFO    [Setup] Logrotate Timer initialized
+2026-12-02T15:28:13.113Z INFO    [Setup] Logrotate completed.
+2026-12-02T15:28:13.187Z INFO    [Global] IP Ranges fetch is enabled
+2026-12-02T15:28:13.187Z INFO    [IP Ranges] Fetching IP Ranges from online services...
+2026-12-02T15:28:13.188Z INFO    [IP Ranges] Fetching https://ip-ranges.amazonaws.com/ip-ranges.json
+2026-12-02T15:28:13.636Z INFO    [IP Ranges] Fetching https://www.cloudflare.com/ips-v4
+2026-12-02T15:28:13.770Z INFO    [IP Ranges] Fetching https://www.cloudflare.com/ips-v6
+2026-12-02T15:28:13.929Z INFO    [SSL] Let's Encrypt Renewal Timer initialized
+2026-12-02T15:28:13.930Z INFO    [SSL] Renewing SSL certs expiring within 30 days ...
+2026-12-02T15:28:13.933Z INFO    [IP Ranges] IP Ranges Renewal Timer initialized
+2026-12-02T15:28:13.935Z INFO    [SSL] Completed SSL cert renew process
+2026-12-02T15:28:13.936Z INFO    [Global] Backend PID 238 listening on port 3000 ...
+2026-12-02T15:40:04.549Z INFO    [Global] PID 238 received SIGTERM
+2026-12-02T16:30:34.509Z INFO    [Global] Using Sqlite: /data/database.sqlite
+2026-12-02T16:30:34.634Z INFO    [Migrate] Current database version: none
+2026-12-02T16:30:34.654Z INFO    [Setup] Logrotate Timer initialized
+2026-12-02T16:30:34.661Z INFO    [Setup] Logrotate completed.
+2026-12-02T16:30:34.708Z INFO    [Global] IP Ranges fetch is enabled
+2026-12-02T16:30:34.709Z INFO    [IP Ranges] Fetching IP Ranges from online services...
+2026-12-02T16:30:34.709Z INFO    [IP Ranges] Fetching https://ip-ranges.amazonaws.com/ip-ranges.json
+2026-12-02T16:30:35.085Z INFO    [IP Ranges] Fetching https://www.cloudflare.com/ips-v4
+2026-12-02T16:30:35.249Z INFO    [IP Ranges] Fetching https://www.cloudflare.com/ips-v6
+2026-12-02T16:30:35.394Z INFO    [SSL] Let's Encrypt Renewal Timer initialized
+2026-12-02T16:30:35.395Z INFO    [SSL] Renewing SSL certs expiring within 30 days ...
+2026-12-02T16:30:35.397Z INFO    [IP Ranges] IP Ranges Renewal Timer initialized
+2026-12-02T16:30:35.400Z INFO    [SSL] Completed SSL cert renew process
+2026-12-02T16:30:35.400Z INFO    [Global] Backend PID 238 listening on port 3000 ...
+2026-12-02T16:33:15.231Z INFO    [Remote Version] Fetching https://api.github.com/repos/NginxProxyManager/nginx-proxy-manager/releases/latest
+2026-12-02T16:34:16.601Z INFO    [Nginx] Reloading Nginx
+2026-12-02T16:34:55.277Z INFO    [Nginx] Reloading Nginx
+2026-12-02T16:35:34.600Z INFO    [Nginx] Reloading Nginx
+2026-12-02T16:38:19.213Z INFO    [Nginx] Reloading Nginx
+2026-12-02T16:42:17.693Z INFO    [Nginx] Reloading Nginx
+2026-12-02T16:43:28.384Z INFO    [Global] PID 238 received SIGTERM
+2026-12-02T16:43:49.624Z INFO    [Global] Using Sqlite: /data/database.sqlite
+2026-12-02T16:43:49.715Z INFO    [Migrate] Current database version: none
+2026-12-02T16:43:49.752Z INFO    [Setup] Logrotate Timer initialized
+2026-12-02T16:43:49.758Z INFO    [Setup] Logrotate completed.
+2026-12-02T16:43:49.810Z INFO    [Global] IP Ranges fetch is enabled
+2026-12-02T16:43:49.811Z INFO    [IP Ranges] Fetching IP Ranges from online services...
+2026-12-02T16:43:49.811Z INFO    [IP Ranges] Fetching https://ip-ranges.amazonaws.com/ip-ranges.json
+2026-12-02T16:43:50.148Z INFO    [IP Ranges] Fetching https://www.cloudflare.com/ips-v4
+2026-12-02T16:43:50.271Z INFO    [IP Ranges] Fetching https://www.cloudflare.com/ips-v6
+2026-12-02T16:43:50.388Z INFO    [SSL] Let's Encrypt Renewal Timer initialized
+2026-12-02T16:43:50.389Z INFO    [SSL] Renewing SSL certs expiring within 30 days ...
+2026-12-02T16:43:50.390Z INFO    [IP Ranges] IP Ranges Renewal Timer initialized
+2026-12-02T16:43:50.392Z INFO    [SSL] Completed SSL cert renew process
+2026-12-02T16:43:50.392Z INFO    [Global] Backend PID 244 listening on port 3000 ...
+2026-12-02T16:43:52.465Z INFO    [Remote Version] Fetching https://api.github.com/repos/NginxProxyManager/nginx-proxy-manager/releases/latest
+2026-12-02T16:53:28.299Z INFO    [Nginx] Reloading Nginx
+2026-12-02T16:55:17.065Z INFO    [Global] PID 244 received SIGTERM
+2026-12-02T16:55:30.686Z INFO    [Global] Using Sqlite: /data/database.sqlite
+2026-12-02T16:55:30.779Z INFO    [Migrate] Current database version: none
+2026-12-02T16:55:30.807Z INFO    [Setup] Logrotate Timer initialized
+2026-12-02T16:55:30.813Z INFO    [Setup] Logrotate completed.
+2026-12-02T16:55:30.862Z INFO    [Global] IP Ranges fetch is enabled
+2026-12-02T16:55:30.862Z INFO    [IP Ranges] Fetching IP Ranges from online services...
+2026-12-02T16:55:30.863Z INFO    [IP Ranges] Fetching https://ip-ranges.amazonaws.com/ip-ranges.json
+2026-12-02T16:55:31.178Z INFO    [IP Ranges] Fetching https://www.cloudflare.com/ips-v4
+2026-12-02T16:55:31.352Z INFO    [IP Ranges] Fetching https://www.cloudflare.com/ips-v6
+2026-12-02T16:55:31.476Z INFO    [SSL] Let's Encrypt Renewal Timer initialized
+2026-12-02T16:55:31.476Z INFO    [SSL] Renewing SSL certs expiring within 30 days ...
+2026-12-02T16:55:31.478Z INFO    [IP Ranges] IP Ranges Renewal Timer initialized
+2026-12-02T16:55:31.480Z INFO    [SSL] Completed SSL cert renew process
+2026-12-02T16:55:31.480Z INFO    [Global] Backend PID 244 listening on port 3000 ...
+2026-12-02T16:55:55.081Z INFO    [Remote Version] Fetching https://api.github.com/repos/NginxProxyManager/nginx-proxy-manager/releases/latest
+2026-12-02T17:01:44.979Z INFO    [Global] PID 244 received SIGTERM
+2026-12-02T17:02:04.113Z INFO    [Global] Using Sqlite: /data/database.sqlite
+2026-12-02T17:02:04.205Z INFO    [Migrate] Current database version: none
+2026-12-02T17:02:04.236Z INFO    [Setup] Logrotate Timer initialized
+2026-12-02T17:02:04.243Z INFO    [Setup] Logrotate completed.
+2026-12-02T17:02:04.295Z INFO    [Global] IP Ranges fetch is enabled
+2026-12-02T17:02:04.295Z INFO    [IP Ranges] Fetching IP Ranges from online services...
+2026-12-02T17:02:04.296Z INFO    [IP Ranges] Fetching https://ip-ranges.amazonaws.com/ip-ranges.json
+2026-12-02T17:02:04.685Z INFO    [IP Ranges] Fetching https://www.cloudflare.com/ips-v4
+2026-12-02T17:02:04.809Z INFO    [IP Ranges] Fetching https://www.cloudflare.com/ips-v6
+2026-12-02T17:02:04.927Z INFO    [SSL] Let's Encrypt Renewal Timer initialized
+2026-12-02T17:02:04.928Z INFO    [SSL] Renewing SSL certs expiring within 30 days ...
+2026-12-02T17:02:04.929Z INFO    [IP Ranges] IP Ranges Renewal Timer initialized
+2026-12-02T17:02:04.931Z INFO    [SSL] Completed SSL cert renew process
+2026-12-02T17:02:04.931Z INFO    [Global] Backend PID 244 listening on port 3000 ...
+2026-12-02T17:02:32.285Z INFO    [Remote Version] Fetching https://api.github.com/repos/NginxProxyManager/nginx-proxy-manager/releases/latest
+2026-12-02T17:02:39.744Z INFO    [Nginx] Reloading Nginx
+2026-12-02T17:05:26.034Z INFO    [Nginx] Reloading Nginx
+2026-12-02T17:06:54.155Z INFO    [Nginx] Reloading Nginx
+2026-12-02T17:09:10.097Z INFO    [Nginx] Reloading Nginx
+2026-12-02T17:09:36.180Z INFO    [Global] PID 244 received SIGTERM
+2026-12-02T17:09:49.371Z INFO    [Global] Using Sqlite: /data/database.sqlite
+2026-12-02T17:09:49.463Z INFO    [Migrate] Current database version: none
+2026-12-02T17:09:49.495Z INFO    [Setup] Logrotate Timer initialized
+2026-12-02T17:09:49.501Z INFO    [Setup] Logrotate completed.
+2026-12-02T17:09:49.550Z INFO    [Global] IP Ranges fetch is enabled
+2026-12-02T17:09:49.550Z INFO    [IP Ranges] Fetching IP Ranges from online services...
+2026-12-02T17:09:49.550Z INFO    [IP Ranges] Fetching https://ip-ranges.amazonaws.com/ip-ranges.json
+2026-12-02T17:09:49.924Z INFO    [IP Ranges] Fetching https://www.cloudflare.com/ips-v4
+2026-12-02T17:09:50.054Z INFO    [IP Ranges] Fetching https://www.cloudflare.com/ips-v6
+2026-12-02T17:09:50.173Z INFO    [SSL] Let's Encrypt Renewal Timer initialized
+2026-12-02T17:09:50.174Z INFO    [SSL] Renewing SSL certs expiring within 30 days ...
+2026-12-02T17:09:50.176Z INFO    [IP Ranges] IP Ranges Renewal Timer initialized
+2026-12-02T17:09:50.178Z INFO    [SSL] Completed SSL cert renew process
+2026-12-02T17:09:50.178Z INFO    [Global] Backend PID 244 listening on port 3000 ...
+2026-12-02T17:10:27.764Z INFO    [Global] PID 244 received SIGTERM
+2026-12-02T17:10:41.077Z INFO    [Global] Using Sqlite: /data/database.sqlite
+2026-12-02T17:10:41.168Z INFO    [Migrate] Current database version: none
+2026-12-02T17:10:41.195Z INFO    [Setup] Logrotate Timer initialized
+2026-12-02T17:10:41.201Z INFO    [Setup] Logrotate completed.
+2026-12-02T17:10:41.252Z INFO    [Global] IP Ranges fetch is enabled
+2026-12-02T17:10:41.253Z INFO    [IP Ranges] Fetching IP Ranges from online services...
+2026-12-02T17:10:41.253Z INFO    [IP Ranges] Fetching https://ip-ranges.amazonaws.com/ip-ranges.json
+2026-12-02T17:10:41.939Z INFO    [IP Ranges] Fetching https://www.cloudflare.com/ips-v4
+2026-12-02T17:10:42.076Z INFO    [IP Ranges] Fetching https://www.cloudflare.com/ips-v6
+2026-12-02T17:10:42.210Z INFO    [SSL] Let's Encrypt Renewal Timer initialized
+2026-12-02T17:10:42.211Z INFO    [SSL] Renewing SSL certs expiring within 30 days ...
+2026-12-02T17:10:42.212Z INFO    [IP Ranges] IP Ranges Renewal Timer initialized
+2026-12-02T17:10:42.214Z INFO    [SSL] Completed SSL cert renew process
+2026-12-02T17:10:42.214Z INFO    [Global] Backend PID 244 listening on port 3000 ...
+2026-12-02T17:11:03.630Z INFO    [Global] PID 244 received SIGTERM
+2026-12-02T17:11:16.537Z INFO    [Global] Using Sqlite: /data/database.sqlite
+2026-12-02T17:11:16.630Z INFO    [Migrate] Current database version: none
+2026-12-02T17:11:16.661Z INFO    [Setup] Logrotate Timer initialized
+2026-12-02T17:11:16.668Z INFO    [Setup] Logrotate completed.
+2026-12-02T17:11:16.718Z INFO    [Global] IP Ranges fetch is enabled
+2026-12-02T17:11:16.718Z INFO    [IP Ranges] Fetching IP Ranges from online services...
+2026-12-02T17:11:16.719Z INFO    [IP Ranges] Fetching https://ip-ranges.amazonaws.com/ip-ranges.json
+2026-12-02T17:11:17.364Z INFO    [IP Ranges] Fetching https://www.cloudflare.com/ips-v4
+2026-12-02T17:11:17.488Z INFO    [IP Ranges] Fetching https://www.cloudflare.com/ips-v6
+2026-12-02T17:11:17.608Z INFO    [SSL] Let's Encrypt Renewal Timer initialized
+2026-12-02T17:11:17.608Z INFO    [SSL] Renewing SSL certs expiring within 30 days ...
+2026-12-02T17:11:17.610Z INFO    [IP Ranges] IP Ranges Renewal Timer initialized
+2026-12-02T17:11:17.612Z INFO    [SSL] Completed SSL cert renew process
+2026-12-02T17:11:17.612Z INFO    [Global] Backend PID 244 listening on port 3000 ...
+2026-12-02T17:11:25.111Z INFO    [Remote Version] Fetching https://api.github.com/repos/NginxProxyManager/nginx-proxy-manager/releases/latest
+2026-12-02T17:11:59.687Z INFO    [Nginx] Reloading Nginx
+2026-12-02T17:12:22.378Z INFO    [Nginx] Reloading Nginx
+2026-12-02T17:22:06.106Z INFO    [Nginx] Reloading Nginx
+2026-12-02T17:23:43.922Z INFO    [Nginx] Reloading Nginx
+2026-12-02T17:26:25.524Z INFO    [Remote Version] Fetching https://api.github.com/repos/NginxProxyManager/nginx-proxy-manager/releases/latest
+2026-12-02T17:26:31.349Z INFO    [Nginx] Reloading Nginx
+2026-12-02T17:26:39.749Z INFO    [Nginx] Reloading Nginx
+2026-12-02T17:28:40.459Z INFO    [Nginx] Reloading Nginx
+2026-12-02T17:31:45.268Z INFO    [Nginx] Reloading Nginx
+2026-12-02T17:37:33.892Z INFO    [Global] PID 244 received SIGTERM
+2026-12-02T17:37:51.304Z INFO    [Global] Using Sqlite: /data/database.sqlite
+2026-12-02T17:37:51.397Z INFO    [Migrate] Current database version: none
+2026-12-02T17:37:51.428Z INFO    [Setup] Logrotate Timer initialized
+2026-12-02T17:37:51.435Z INFO    [Setup] Logrotate completed.
+2026-12-02T17:37:51.486Z INFO    [Global] IP Ranges fetch is enabled
+2026-12-02T17:37:51.487Z INFO    [IP Ranges] Fetching IP Ranges from online services...
+2026-12-02T17:37:51.487Z INFO    [IP Ranges] Fetching https://ip-ranges.amazonaws.com/ip-ranges.json
+2026-12-02T17:37:51.853Z INFO    [IP Ranges] Fetching https://www.cloudflare.com/ips-v4
+2026-12-02T17:37:51.959Z INFO    [IP Ranges] Fetching https://www.cloudflare.com/ips-v6
+2026-12-02T17:37:52.061Z INFO    [SSL] Let's Encrypt Renewal Timer initialized
+2026-12-02T17:37:52.062Z INFO    [SSL] Renewing SSL certs expiring within 30 days ...
+2026-12-02T17:37:52.063Z INFO    [IP Ranges] IP Ranges Renewal Timer initialized
+2026-12-02T17:37:52.065Z INFO    [SSL] Completed SSL cert renew process
+2026-12-02T17:37:52.065Z INFO    [Global] Backend PID 241 listening on port 3000 ...
+2026-12-02T17:37:55.775Z INFO    [Remote Version] Fetching https://api.github.com/repos/NginxProxyManager/nginx-proxy-manager/releases/latest
+2026-12-02T17:42:25.287Z INFO    [Global] PID 241 received SIGTERM
