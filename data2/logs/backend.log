@@ -260,3 +260,19 @@
 2026-12-02T17:37:52.065Z INFO    [Global] Backend PID 241 listening on port 3000 ...
 2026-12-02T17:37:55.775Z INFO    [Remote Version] Fetching https://api.github.com/repos/NginxProxyManager/nginx-proxy-manager/releases/latest
 2026-12-02T17:42:25.287Z INFO    [Global] PID 241 received SIGTERM
+2026-12-02T17:54:37.213Z INFO    [Global] Using Sqlite: /data/database.sqlite
+2026-12-02T17:54:37.310Z INFO    [Migrate] Current database version: none
+2026-12-02T17:54:37.343Z INFO    [Setup] Logrotate Timer initialized
+2026-12-02T17:54:37.349Z INFO    [Setup] Logrotate completed.
+2026-12-02T17:54:37.400Z INFO    [Global] IP Ranges fetch is enabled
+2026-12-02T17:54:37.400Z INFO    [IP Ranges] Fetching IP Ranges from online services...
+2026-12-02T17:54:37.401Z INFO    [IP Ranges] Fetching https://ip-ranges.amazonaws.com/ip-ranges.json
+2026-12-02T17:54:37.782Z INFO    [IP Ranges] Fetching https://www.cloudflare.com/ips-v4
+2026-12-02T17:54:37.914Z INFO    [IP Ranges] Fetching https://www.cloudflare.com/ips-v6
+2026-12-02T17:54:38.035Z INFO    [SSL] Let's Encrypt Renewal Timer initialized
+2026-12-02T17:54:38.035Z INFO    [SSL] Renewing SSL certs expiring within 30 days ...
+2026-12-02T17:54:38.037Z INFO    [IP Ranges] IP Ranges Renewal Timer initialized
+2026-12-02T17:54:38.039Z INFO    [SSL] Completed SSL cert renew process
+2026-12-02T17:54:38.039Z INFO    [Global] Backend PID 244 listening on port 3000 ...
+2026-12-02T17:54:40.789Z INFO    [Remote Version] Fetching https://api.github.com/repos/NginxProxyManager/nginx-proxy-manager/releases/latest
+2026-12-02T17:54:49.825Z INFO    [Nginx] Reloading Nginx
