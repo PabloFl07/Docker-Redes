@@ -1,0 +1,36 @@
+[server]
+# Sirve static/ en /app/static/ (fuentes locales: la presentación no depende de internet)
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#2563eb"
+backgroundColor = "#f4f5f7"
+secondaryBackgroundColor = "#eef0f3"
+textColor = "#0f172a"
+borderColor = "#e3e6eb"
+baseRadius = "10px"
+font = "Inter, system-ui, sans-serif"
+headingFont = "'Space Grotesk', Inter, sans-serif"
+codeFont = "'JetBrains Mono', ui-monospace, monospace"
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/fonts/inter.woff2"
+weight = "100 900"
+
+[[theme.fontFaces]]
+family = "Space Grotesk"
+url = "app/static/fonts/space-grotesk.woff2"
+weight = "300 700"
+
+[[theme.fontFaces]]
+family = "JetBrains Mono"
+url = "app/static/fonts/jetbrains-mono.woff2"
+weight = "100 800"
