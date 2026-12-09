@@ -122,7 +122,7 @@ def file_code(rel: str, numbers: bool = True) -> str:
 
 
 def code_viewer(rel: str, note: str = "Se carga del repositorio en directo") -> str:
-    return (f'<div class="code-card"><div class="code-head"><span class="code-file">{icon("file", 18, "#7ea6ff")}'
+    return (f'<div class="code-card"><div class="code-head"><span class="code-file">{icon("file", 16, "#7ea6ff")}'
             f'{esc(rel)}</span><span class="code-note">{esc(note)}</span></div>{file_code(rel)}</div>')
 
 
@@ -157,7 +157,7 @@ def link_card(page: str, inner_html: str, key: str, cls: str = ""):
 def pager(current: int):
     """Tarjetas Anterior / Siguiente al pie de cada sección."""
     prev_i, next_i = current - 1, (current + 1) % len(PAGES)
-    st.html('<div style="height:40px"></div>')
+    st.html('<div style="height:35px"></div>')
     cols = st.columns(2, gap="medium")
     with cols[0]:
         if prev_i >= 0:
@@ -176,7 +176,7 @@ def topbar(current_title: str):
     with st.container(key="topbar", horizontal=True, vertical_alignment="center"):
         st.html(f"""
 <div class="brand">
-  <span class="brand-logo">{icon("box", 30, "#7ea6ff", 1.8)}</span>
+  <span class="brand-logo">{icon("box", 26, "#7ea6ff", 1.8)}</span>
   <span><span class="brand-name">Docker y Servicios</span>
   <span class="brand-sub">Redes · Grado en IA</span></span>
 </div>""", width="content")

@@ -28,19 +28,19 @@ st.html(f'<div class="team"><span class="label">Equipo</span>{personas}</div>')
 st.html(section_head("Tres piezas") + f"""
 <div class="pieces">
   <div class="card piece">
-    <div class="piece-top"><span class="ico blue">{icon("monitor", 24, "#2563eb")}</span><span class="piece-num">01</span></div>
+    <div class="piece-top"><span class="ico blue">{icon("monitor", 21, "#2563eb")}</span><span class="piece-num">01</span></div>
     <h3>Local</h3>
     <p>Contenedor Docker <span class="icode">node-local</span> en la red <span class="icode">red-local</span>.</p>
     <div class="out-strip"><span>→</span>Redes IA - Local</div>
   </div>
   <div class="card piece">
-    <div class="piece-top"><span class="ico green">{icon("cloud", 24, "#157a4f")}</span><span class="piece-num">02</span></div>
+    <div class="piece-top"><span class="ico green">{icon("cloud", 21, "#157a4f")}</span><span class="piece-num">02</span></div>
     <h3>Remote</h3>
     <p>Alojada en Alwaysdata, en <span class="icode">pruebaredes.alwaysdata.net</span>.</p>
     <div class="out-strip"><span>→</span>Redes IA - Remote</div>
   </div>
   <div class="card piece">
-    <div class="piece-top"><span class="ico orange">{icon("split", 24, "#b4530a")}</span><span class="piece-num">03</span></div>
+    <div class="piece-top"><span class="ico orange">{icon("split", 21, "#b4530a")}</span><span class="piece-num">03</span></div>
     <h3>Proxy</h3>
     <p>Contenedor <span class="icode">nginx-proxy</span>, único puerto publicado: el 80.</p>
     <div class="routes-chips"><span class="route-chip">/home/</span><span class="route-chip">/local/</span>
@@ -99,9 +99,9 @@ st.html(section_head("Arquitectura final",
 izq, der = st.columns([0.92, 1.08], gap="large")
 with izq:
     st.html("""
-<div class="struct-left" style="margin-top:64px">
+<div class="struct-left" style="margin-top:56.5px">
   <h2 class="h2">Estructura del proyecto</h2>
-  <p class="lead" style="font-size:20px;margin-top:22px">Cada carpeta corresponde a un apartado de la
+  <p class="lead" style="font-size:17.5px;margin-top:19.5px">Cada carpeta corresponde a un apartado de la
   presentación. Los ficheros se leen en directo desde el repositorio.</p>
 </div>""")
     for i, (carpeta, num, f) in enumerate([
@@ -112,7 +112,7 @@ with izq:
         link_card(f, f'<span class="mono">{carpeta}</span><span class="go">Apartado {num} →</span>',
                   f"struct{i}", "rowlink")
 with der:
-    st.html("""<div class="tree" style="margin-top:64px"><span class="g">├──</span> docker-compose.yml      <span class="c"># node-local + nginx en red-local</span>
+    st.html("""<div class="tree" style="margin-top:56.5px"><span class="g">├──</span> docker-compose.yml      <span class="c"># node-local + nginx en red-local</span>
 <span class="g">├──</span> Local/                  <span class="c"># Dockerfile + .dockerignore</span>
 <span class="g">├──</span> Remote/                 <span class="c"># app desplegada en Alwaysdata</span>
 <span class="g">└──</span> nginx/

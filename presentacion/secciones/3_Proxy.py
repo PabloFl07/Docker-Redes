@@ -40,7 +40,7 @@ FICHEROS = [
 ]
 
 tarjetas = "".join(
-    f'<div class="card feature"><span class="ico {c}">{icon(i, 24, col)}</span><h3>{t}</h3><p>{d}</p></div>'
+    f'<div class="card feature"><span class="ico {c}">{icon(i, 21, col)}</span><h3>{t}</h3><p>{d}</p></div>'
     for i, c, col, t, d in FEATURES)
 filas = "".join(
     f'<tr><td class="u">{u}</td><td class="b">{b}</td>'

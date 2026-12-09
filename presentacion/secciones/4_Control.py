@@ -66,7 +66,7 @@ with izq:
             st.html('<div class="urlbox">localhost/home/</div>')
             st.link_button("Abrir ↗", HOME_URL, key="open_home")
         # El iframe lo carga tu navegador, así que apunta a tu localhost.
-        st.iframe(f"{HOME_URL}?r={st.session_state.get('home_key', 0)}", height=560)
+        st.iframe(f"{HOME_URL}?r={st.session_state.get('home_key', 0)}", height=500)
 
 with der:
     with st.container(key="commands"):
@@ -140,7 +140,7 @@ with st.container(key="balancer"):
                 '<p class="sub">Peticiones a <code>/balanced/</code> en round-robin.</p></div>')
         with st.container(key="lbctl", horizontal=True, vertical_alignment="center", width="content"):
             st.html('<span class="lbl">Peticiones</span>', width="content")
-            n = st.slider("Peticiones", 2, 20, 6, label_visibility="collapsed", width=240)
+            n = st.slider("Peticiones", 2, 20, 6, label_visibility="collapsed", width=210)
             lanzar = st.button("Lanzar peticiones", key="run_lb")
 
     if lanzar:
@@ -158,7 +158,7 @@ with st.container(key="balancer"):
 
     filas = st.session_state.get("balanceo")
     if not filas:
-        st.html('<p class="lbnote" style="margin-top:4px!important">Pulsa <b>Lanzar peticiones</b> para '
+        st.html('<p class="lbnote" style="margin-top:3.5px!important">Pulsa <b>Lanzar peticiones</b> para '
                 "ver a qué servidor va cada una.</p>")
     else:
         seq = "".join(f'<span class="{d[0]}">{d[0]}</span>' for _, d, _, _ in filas)

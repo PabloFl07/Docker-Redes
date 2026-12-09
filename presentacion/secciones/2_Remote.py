@@ -30,7 +30,7 @@ with izq:
     pasos = "".join(f'<div class="vstep"><span class="num green">{i}</span><div><h4>{t}</h4><p>{d}</p></div></div>'
                     for i, (t, d) in enumerate(PASOS, 1))
     st.html(f"""
-<h2 class="h2" style="font-size:40px!important;margin-top:28px!important">Pasos del despliegue</h2>
+<h2 class="h2" style="font-size:35px!important;margin-top:24.5px!important">Pasos del despliegue</h2>
 <div class="vsteps">{pasos}</div>
 <div class="terminal">
   <div class="term-head"><i></i><i></i><i></i><span>ssh · alwaysdata</span></div>
@@ -42,7 +42,7 @@ with izq:
 
 with der:
     st.html("""
-<div class="card side-card" style="margin-top:28px">
+<div class="card side-card" style="margin-top:24.5px">
   <h3>Configuración del sitio</h3>
   <table class="kv">
     <tr><th>Campo</th><th>Valor</th></tr>
@@ -61,12 +61,12 @@ with der:
         ok, msg = res
         cls = "ok" if ok else "err"
         estado = f'<span class="status {cls}"><span class="dot {cls}"></span>{"En línea" if ok else "Sin respuesta"}</span>'
-        detalle = f'<div class="urlbox" style="margin-top:10px;background:none;padding:0 4px">{esc(msg)}</div>'
+        detalle = f'<div class="urlbox" style="margin-top:9px;background:none;padding:0 3.5px">{esc(msg)}</div>'
 
     with st.container(key="livetest"):
         st.html(f"""
-<div class="live-head"><h3 class="h3" style="font-size:28px!important">Prueba en directo</h3>{estado}</div>
-<div class="urlbox" style="margin-top:22px">pruebaredes.alwaysdata.net</div>{detalle}""")
+<div class="live-head"><h3 class="h3" style="font-size:24.5px!important">Prueba en directo</h3>{estado}</div>
+<div class="urlbox" style="margin-top:19.5px">pruebaredes.alwaysdata.net</div>{detalle}""")
         with st.container(key="livebtns", horizontal=True):
             st.button("Comprobar sitio", key="chk_remote", on_click=comprobar, width="stretch")
             st.link_button("Abrir sitio ↗", REMOTE_URL, key="open_remote", width="stretch")
