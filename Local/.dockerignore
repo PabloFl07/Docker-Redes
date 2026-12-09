@@ -1,0 +1,4 @@
+# Al contexto de build solo llegan los .js y .json de la versión Local
+*
+!*.js
+!*.json

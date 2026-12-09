@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Redes IA</title>
+  <style>
+    body { font-family: sans-serif; background: #0f1419; color: #e6edf3; text-align: center; padding-top: 15vh; }
+    a {
+      display: inline-block; width: 160px; margin: 10px; padding: 14px;
+      border-radius: 8px; background: #58a6ff; color: #0f1419;
+      text-decoration: none; font-weight: bold;
+    }
+    .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: gray; margin-right: 6px; }
+  </style>
+</head>
+<body>
+  <h1>Práctica Docker y Servicios</h1>
+
+  <a href="/local/" target="_blank"><span class="dot" id="local"></span>Local</a>
+  <a href="/remote/" target="_blank"><span class="dot" id="remote"></span>Remote</a>
+  <a href="/balanced/" target="_blank"><span class="dot" id="balanced"></span>Balanceador</a>
+
+  <script>
+    // Punto verde si el servicio responde, rojo si no
+    for (const id of ["local", "remote", "balanced"]) {
+      fetch(`/${id}/`)
+        .then(r => r.ok ? "lime" : "red")
+        .catch(() => "red")
+        .then(color => document.getElementById(id).style.background = color);
+    }
+  </script>
+</body>
+</html>

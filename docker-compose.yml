@@ -1,0 +1,24 @@
+services:
+
+  node-local:
+    build: ./Local
+    container_name: node-local
+    expose:
+      - "3000"              # solo accesible dentro de la red
+    networks:
+      - red-local
+
+  nginx:
+    image: nginx:alpine
+    container_name: nginx-proxy
+    ports:
+      - "80:80"             # único puerto publicado
+    volumes:
+      - ./nginx/default.conf:/etc/nginx/conf.d/default.conf
+      - ./nginx/html:/usr/share/nginx/html
+    networks:
+      - red-local
+
+networks:
+  red-local:
+    name: red-local
