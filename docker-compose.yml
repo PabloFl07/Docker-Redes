@@ -18,6 +18,8 @@ services:
       - ./nginx/html:/usr/share/nginx/html
     networks:
       - red-local
+    depends_on:
+      - node-local
 
 networks:
   red-local:
